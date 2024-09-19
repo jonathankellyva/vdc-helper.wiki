@@ -1,3 +1,10 @@
+This tool is completely free and open source, but if you would like to [send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
+
+Thank you,  
+Jonathan Kelly
+
+# What's New
+
 ## 2024-09-16
 
 * When editing the Sample Script, it no longer exits editing mode when the text editor loses focus, since this was causing finicky behavior sometimes. Instead, there is now a Save/Close button that you click. As before (although it was undocumented), you can still also hold down a modifier key like shift/alt/option/windows/command/ctrl while hitting Enter to save the script without having to click the Save button. You can also hit Esc to cancel your current edits.
