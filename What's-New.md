@@ -2,7 +2,7 @@
 
 ## 2024-09-16
 
-* When editing the Sample Script, is no longer exits editing mode when the text editor loses focus, since this was causing finicky behavior sometimes. Instead, there is now a Save/Close button that you click. As before (although it was undocumented), you can still also hold down a modifier key like shift/alt/option/windows/command/ctrl while hitting Enter to save the script without having to click the Save button. You can also hit Esc to cancel your current edits.
+* When editing the Sample Script, it no longer exits editing mode when the text editor loses focus, since this was causing finicky behavior sometimes. Instead, there is now a Save/Close button that you click. As before (although it was undocumented), you can still also hold down a modifier key like shift/alt/option/windows/command/ctrl while hitting Enter to save the script without having to click the Save button. You can also hit Esc to cancel your current edits.
 * If any audio (mp3), video (mp4), or image (png) files are included as reference files on a job listing page, embed them directly in the page so that you don't have to download them and open them in a separate program.
 * Similarly, if the Performance Details includes any YouTube links, embed the video directly in the page.
 
