@@ -5,6 +5,10 @@ Jonathan Kelly
 
 ***
 
+## 2024-09-30
+
+* Highlight Live Directed Session tags (i.e., the little bubbles that say "Zoom", "Source Connect", etc.) in gold so that they stand out. This is done on both the Job Details page and the Job Response page.
+
 ## 2024-09-29
 
 * When selecting a response template while responding to a job, you will now have the option to check "Automatically use this template by default", which will cause this response template to filled in by default for all future jobs.
