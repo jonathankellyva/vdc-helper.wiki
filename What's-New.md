@@ -9,6 +9,7 @@ Jonathan Kelly
 
 * Highlight Live Directed Session tags (i.e., the little bubbles that say "Zoom", "Source Connect", etc.) in gold so that they stand out. This is done on both the Job Details page and the Job Response page.
 * The Job Response page also now highlights ads in red/green, just like is already done on the Job Details page. This helps ads stand out when responding to a job (or editing your response), not just when viewing the job details.
+* Note: Unfortunately, after a recent redesign of the GVAA Rate Guide page, the GVAA links to individual sections no longer work. I will try to come up with a solution for this. In the meantime, the links will still take you to the GVAA Rate Guide, but they just won't scroll down to the proper section automatically.
 
 ## 2024-09-29
 
