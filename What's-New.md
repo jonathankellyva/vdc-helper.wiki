@@ -5,6 +5,10 @@ Jonathan Kelly
 
 ***
 
+## 2024-09-29
+
+* When selecting a response template while responding to a job, you will now have the option to check "Automatically use this template by default", which will cause this response template to filled in by default for all future jobs.
+
 ## 2024-09-26
 
 * For jobs you've responded to, add audio controls to play your audition right above the Sample Script. This makes it much easier to play back your audition while reading the script without having to open both the Job Details and My Response pages in separate tabs.
