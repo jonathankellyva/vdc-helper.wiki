@@ -5,6 +5,26 @@ Jonathan Kelly
 
 ***
 
+## 2024-10-07
+
+* Send notifications when new job invitations are received and when auditions are listened to or shortlisted by clients.
+
+There is now a new bell icon at the top of all pages, which you can click to see your latest notifications (newest on top). When there are unread notifications, the bell will be red so that it stands out.
+
+> ![Alerts Menu](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/alerts-menu.png)
+
+Clicking on a notification will navigate to the corresponding job page.
+
+The first time you receive a notification, your browser will prompt you to allow the Voices.com website to pop up notifications when they arrive, using the native notifications mechanism of your computer. If you don't want to enable this, you don't need to do so. If you do not enable the notifications, you can still view the notifications by clicking the bell icon at the top of the page.
+
+_(example desktop notifications on a Mac)_
+
+> ![Desktop Notifications](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/desktop-notifications.png)
+
+Note that you might need to adjust the notification settings for your computer in order for the notifications to actually pop up on your screen. For example, on a Mac, you might need to visit <i>System Preferences -> Notifications -> (Your Browser)</i> and enable your browser to display desktop notifications as either banners or alerts.
+
+Also, in order for the VDC Helper tool to check periodically for new jobs and audition listens/shortlists and to send you notifications, you will need to leave open at least one Voices.com page in your browser.
+
 ## 2024-09-30
 
 * Highlight Live Directed Session tags (i.e., the little bubbles that say "Zoom", "Source Connect", etc.) in gold so that they stand out. This is done on both the Job Details page and the Job Response page.
