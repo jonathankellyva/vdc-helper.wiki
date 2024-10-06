@@ -7,6 +7,10 @@ Jonathan Kelly
 
 ## 2024-10-07
 
+* On the Job Details page, when embedding the audio player for your audition above the Sample Script, also indicate whether the audition was listened to and/or shortlisted by the client.
+
+> ![Your Audition Client Activity](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/your-audition-with-client-activity.png)
+
 * Send notifications when new job invitations are received and when auditions are listened to or shortlisted by clients.
 
 There is now a new bell icon at the top of all pages, which you can click to see your latest notifications (newest on top). When there are unread notifications, the bell will be red so that it stands out.
