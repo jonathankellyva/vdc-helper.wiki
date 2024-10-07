@@ -1,11 +1,19 @@
-This tool is completely free and open source, but if you would like to [send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
+This browser extension is completely free and open source, but if you would like to [send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
 
 Thank you,  
 Jonathan Kelly
 
 ***
 
-## 2024-10-07
+## 2024-10-10
+
+The Voices.com Helper is now a full browser extension! Well, almost. It has been approved for public consumption in the [Firefox Browser Add-ons](https://addons.mozilla.org/en-US/firefox/) site, so you can now install it on Firefox for Desktop or Android, but I hear it's going to take at least a couple of weeks for it to be accepted into the [Google Chrome Web Store](https://chromewebstore.google.com/), so it can't yet be used on Chrome.
+
+The original Tampermonkey script is going to be discontinued, so once the browser extension has been accepted into other major plugin repositories (for Google Chrome and maybe for Microsoft Edge), I will update the Tampermonkey script to remove all of its features and instead direct you to remove the Tampermonkey script and install the browser extension.
+
+[Here](https://github.com/jonathankellyva/vdc-helper/wiki/Browser-Extension-Migration) are instructions for removing the Tampermonkey script and installing the browser extension.
+
+There are also some new features in the first release of the browser extension (which are not present in the Tampermonkey script, since I will no longer be updating it):
 
 * On the Job Details page, when embedding the audio player for your audition above the Sample Script, also indicate whether the audition was listened to and/or shortlisted by the client.
 
@@ -26,8 +34,6 @@ _(example desktop notifications on a Mac)_
 > ![Desktop Notifications](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/desktop-notifications.png)
 
 Note that you might need to adjust the notification settings for your computer in order for the notifications to actually pop up on your screen. For example, on a Mac, you might need to visit <i>System Preferences -> Notifications -> (Your Browser)</i> and enable your browser to display desktop notifications as either banners or alerts.
-
-Also, in order for the VDC Helper tool to check periodically for new jobs and audition listens/shortlists and to send you notifications, you will need to leave open at least one Voices.com page in your browser.
 
 ## 2024-09-30
 
