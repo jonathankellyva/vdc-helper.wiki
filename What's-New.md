@@ -1,4 +1,5 @@
-This browser extension is completely free and open source, but if you would like to [send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
+This browser extension is completely free and open source, but if you would like to
+[send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
 
 Thank you,  
 Jonathan Kelly
@@ -7,37 +8,53 @@ Jonathan Kelly
 
 ## 2024-10-10
 
-The Voices.com Helper is now a full browser extension! Well, almost. It has been approved for public consumption in the [Firefox Browser Add-ons](https://addons.mozilla.org/en-US/firefox/) site, so you can now install it on Firefox for Desktop or Android, but I hear it's going to take at least a couple of weeks for it to be accepted into the [Google Chrome Web Store](https://chromewebstore.google.com/), so it can't yet be used on Chrome.
+The Voices.com Helper is now a full browser extension! Well, almost. It has been approved for public consumption in the
+[Firefox Browser Add-ons](https://addons.mozilla.org/en-US/firefox/) site, so you can now install it on Firefox for
+Desktop or Android, but I hear it's going to take at least a couple of weeks for it to be accepted into the
+[Google Chrome Web Store](https://chromewebstore.google.com/), so it can't yet be used on Chrome.
 
-The original Tampermonkey script is going to be discontinued, so once the browser extension has been accepted into other major plugin repositories (for Google Chrome and maybe for Microsoft Edge), I will update the Tampermonkey script to remove all of its features and instead direct you to remove the Tampermonkey script and install the browser extension.
+The original Tampermonkey script is going to be discontinued, so once the browser extension has been accepted into other
+major plugin repositories (for Google Chrome and maybe for Microsoft Edge), I will update the Tampermonkey script to
+remove all of its features and instead direct you to remove the Tampermonkey script and install the browser extension.
 
-[Here](https://github.com/jonathankellyva/vdc-helper/wiki/Browser-Extension-Migration) are instructions for removing the Tampermonkey script and installing the browser extension.
+[Here](https://github.com/jonathankellyva/vdc-helper/wiki/Browser-Extension-Migration) are instructions for removing the
+Tampermonkey script and installing the browser extension.
 
-There are also some new features in the first release of the browser extension (which are not present in the Tampermonkey script, since I will no longer be updating it):
+There are also some new features in the first release of the browser extension (which are not present in the
+Tampermonkey script, since I will no longer be updating it):
 
-* On the Job Details page, when embedding the audio player for your audition above the Sample Script, also indicate whether the audition was listened to and/or shortlisted by the client.
+* On the Job Details page, when embedding the audio player for your audition above the Sample Script, also indicate
+whether the audition was listened to and/or shortlisted by the client.
 
 > ![Your Audition Client Activity](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/your-audition-with-client-activity.png)
 
 * Send notifications when new job invitations are received and when auditions are listened to or shortlisted by clients.
 
-There is now a new bell icon at the top of all pages, which you can click to see your latest notifications (newest on top). When there are unread notifications, the bell will be red so that it stands out.
+There is now a new bell icon at the top of all pages, which you can click to see your latest notifications (newest on
+top). When there are unread notifications, the bell will be red so that it stands out.
 
 > ![Alerts Menu](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/alerts-menu.png)
 
 Clicking on a notification will navigate to the corresponding job page.
 
-The first time you receive a notification, your browser will prompt you to allow the Voices.com website to pop up notifications when they arrive, using the native notifications mechanism of your computer. If you don't want to enable this, you don't need to do so. If you do not enable the notifications, you can still view the notifications by clicking the bell icon at the top of the page.
+The first time you receive a notification, your browser will prompt you to allow the Voices.com website to pop up
+notifications when they arrive, using the native notifications mechanism of your computer. If you don't want to enable
+this, you don't need to do so. If you do not enable the notifications, you can still view the notifications by clicking
+the bell icon at the top of the page.
 
 _(example desktop notifications on a Mac)_
 
 > ![Desktop Notifications](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/desktop-notifications.png)
 
-Note that you might need to adjust the notification settings for your computer in order for the notifications to actually pop up on your screen. For example, on a Mac, you might need to visit <i>System Preferences -> Notifications -> (Your Browser)</i> and enable your browser to display desktop notifications as either banners or alerts.
+Note that you might need to adjust the notification settings for your computer in order for the notifications to
+actually pop up on your screen. For example, on a Mac, you might need to visit
+<i>System Preferences -> Notifications -> (Your Browser)</i> and enable your browser to display desktop notifications as
+either banners or alerts.
 
 ## 2024-09-30
 
-* Highlight Live Directed Session tags (i.e., the little bubbles that say "Zoom", "Source Connect", etc.) in gold so that they stand out. This is done on both the Job Details page and the Job Response page.
+* Highlight Live Directed Session tags (i.e., the little bubbles that say "Zoom", "Source Connect", etc.) in gold so
+that they stand out. This is done on both the Job Details page and the Job Response page.
 
 _(on Job Details page)_
 
@@ -47,31 +64,41 @@ _(on Response page)_
 
 > ![Live Directed Session tag on Response Page](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/lds-tag-on-response-page.png)
 
-* The Job Response page also now highlights ads in red/green, just like is already done on the Job Details page. This helps ads stand out when responding to a job (or editing your response), not just when viewing the job details.
+* The Job Response page also now highlights ads in red/green, just like is already done on the Job Details page. This
+helps ads stand out when responding to a job (or editing your response), not just when viewing the job details.
 
 > ![Ads on Response Page](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/ads-on-response-page.png)
 
-* Note: Unfortunately, after a recent redesign of the GVAA Rate Guide page, the GVAA links to individual sections no longer work. I will try to come up with a solution for this. In the meantime, the links will still take you to the GVAA Rate Guide, but they just won't scroll down to the proper section automatically.
+* Note: Unfortunately, after a recent redesign of the GVAA Rate Guide page, the GVAA links to individual sections no
+longer work. I will try to come up with a solution for this. In the meantime, the links will still take you to the GVAA
+Rate Guide, but they just won't scroll down to the proper section automatically.
 
 ## 2024-09-29
 
-* When selecting a response template while responding to a job, you will now have the option to check "Automatically use this template by default", which will cause this response template to filled in by default for all future jobs.
+* When selecting a response template while responding to a job, you will now have the option to check "Automatically use
+this template by default", which will cause this response template to filled in by default for all future jobs.
 
 > ![Select Default Template](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/select-default-template.png)
 
 ## 2024-09-26
 
-* For jobs you've responded to, add audio controls to play your audition right above the Sample Script. This makes it much easier to play back your audition while reading the script without having to open both the Job Details and My Response pages in separate tabs.
+* For jobs you've responded to, add audio controls to play your audition right above the Sample Script. This makes it
+much easier to play back your audition while reading the script without having to open both the Job Details and My
+Response pages in separate tabs.
 
 > ![Your Audition](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/your-audition.png)
 
 ## 2024-09-16
 
-* When editing the Sample Script, it no longer exits editing mode when the text editor loses focus, since this was causing finicky behavior sometimes. Instead, there is now a Save/Close button that you click. As before (although it was undocumented), you can still also hold down a modifier key like shift/alt/option/windows/command/ctrl while hitting Enter to save the script without having to click the Save button. You can also hit Esc to cancel your current edits.
+* When editing the Sample Script, it no longer exits editing mode when the text editor loses focus, since this was
+causing finicky behavior sometimes. Instead, there is now a Save/Close button that you click. As before (although it was
+undocumented), you can still also hold down a modifier key like shift/alt/option/windows/command/ctrl while hitting
+Enter to save the script without having to click the Save button. You can also hit Esc to cancel your current edits.
 
 > ![Editing Sample Script](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/editing-sample-script2.png)
 
-* If any audio (mp3/wav), video (mp4), or image (png, jpg, etc.) files are included as reference files on a job listing page, embed them directly in the page so that you don't have to download them and open them in a separate program.
+* If any audio (mp3/wav), video (mp4), or image (png, jpg, etc.) files are included as reference files on a job listing
+page, embed them directly in the page so that you don't have to download them and open them in a separate program.
 
 > ![MP3 Reference File](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/mp3-reference-file.png)
 > ![MP4 Reference File](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/mp4-reference-file.png)
@@ -83,36 +110,50 @@ _(on Response page)_
 
 ## 2024-09-15
 
-* Make ad licensing durations more concise and readable. (e.g., something like "0 Years: 0 Months: 5 Weeks" now just displays as "5 weeks".)
+* Make ad licensing durations more concise and readable. (e.g., something like "0 Years: 0 Months: 5 Weeks" now just
+displays as "5 weeks".)
 
 > ![More readable Licensing Terms](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/more-readable-licensing-terms.png)
 
-* For certain types of ads (currently Online, Radio, and TV), display a GVAA icon ![GVAA logo](https://raw.githubusercontent.com/jonathankellyva/vdc-helper/refs/heads/main/img/gvaa-icon.png) next to the ad licensing details. Clicking the icon will open the [GVAA Rate Guide](https://globalvoiceacademy.com/gvaa-rate-guide-2/) a new tab and navigate directly to the corresponding section for the ad type.
-* In the Sample Script header, show the total number of words in the Sample Script. If you select some of the words in the script, it will also calculate the number of selected words. The calculations also update if you edit the Sample Script.
+* For certain types of ads (currently Online, Radio, and TV), display a GVAA icon
+![GVAA logo](https://raw.githubusercontent.com/jonathankellyva/vdc-helper/refs/heads/main/img/gvaa-icon.png) next to the
+ad licensing details. Clicking the icon will open the
+[GVAA Rate Guide](https://globalvoiceacademy.com/gvaa-rate-guide-2/) a new tab and navigate directly to the
+corresponding section for the ad type.
+
+* In the Sample Script header, show the total number of words in the Sample Script. If you select some of the words in
+the script, it will also calculate the number of selected words. The calculations also update if you edit the Sample Script.
 
 > ![Sample Script Word Count](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/sample-script-word-count.png)
 
 ## 2024-09-11
 
-* Highlight non-perp ads in green so that they stand out just as much as the in-perp ads, which were already being highlighted red.
+* Highlight non-perp ads in green so that they stand out just as much as the in-perp ads, which were already being
+highlighted red.
 
 > ![Highlight Ads](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/non-perp-ads.png)
 
-* Save Sample Script edits across page loads. If you need to reset back to the original script, you may click the Reset button.
+* Save Sample Script edits across page loads. If you need to reset back to the original script, you may click the Reset
+button.
 
 > ![Editing Sample Script](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/editing-sample-script.png)
 
 ## 2024-09-11
 
-* Clicking on the Job Title copies the Job Title to the clipboard. Similarly, clicking the Job ID copies the Job ID to the clipboard. Finally, holding down one of the shift/alt/option/windows/command/ctrl keys while clicking on either the Job Title or Job ID will copy both the Job ID and Job Title to the clipboard. (e.g., "12345 - Awesome Job".) This can be useful when naming a project in your DAW.
+* Clicking on the Job Title copies the Job Title to the clipboard. Similarly, clicking the Job ID copies the Job ID to
+the clipboard. Finally, holding down one of the shift/alt/option/windows/command/ctrl keys while clicking on either the
+Job Title or Job ID will copy both the Job ID and Job Title to the clipboard. (e.g., "12345 - Awesome Job".) This can be
+useful when naming a project in your DAW.
 
 > ![Click to copy Job Title/ID](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/copy-job-title.png)
 
-* Abbreviate US states, Canadian provinces, etc., in client location. This just makes it fit a lot more nicely in the new location at the top of the page, especially on mobile browsers.
+* Abbreviate US states, Canadian provinces, etc., in client location. This just makes it fit a lot more nicely in the
+new location at the top of the page, especially on mobile browsers.
 
 > ![Abbreviated Client Location](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/abbreviated-location.png)
 
-* On the Statistics page, show % shortlisted for both submitted and listened auditions. Previously, it only showed the % of submitted auditions that were shortlisted.
+* On the Statistics page, show % shortlisted for both submitted and listened auditions. Previously, it only showed the %
+of submitted auditions that were shortlisted.
 
 > ![Listen and Shortlist Percentages](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/stat-percentages-new.png)
 
@@ -126,29 +167,37 @@ _(on Response page)_
 
 > ![Hide empty N/A sections](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/hide-empty-sections.png)
 
-* Automatically expand Sample Scripts, rather than always requiring you to click "Read More" on each page load in order to see more than the first few lines.
-* Hide the Managed Services Payment Policy alert at the top of the page for all managed jobs. This alert just takes up a lot of vertical space at the top of the page. Instead, managed jobs will now just have a Voices.com logo added next to the Job ID at the top of the page.
+* Automatically expand Sample Scripts, rather than always requiring you to click "Read More" on each page load in order
+to see more than the first few lines.
+
+* Hide the Managed Services Payment Policy alert at the top of the page for all managed jobs. This alert just takes up a
+lot of vertical space at the top of the page. Instead, managed jobs will now just have a Voices.com logo added next to
+the Job ID at the top of the page.
 
 > ![Hide Managed Services Payment Policy alert](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/managed-services-payment-policy.png)
 
 > ![Client Details with Managed Services icon](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/client-details-managed-services.png)
 
-* If there are any URLs in the Performance Details section, make them actual links that you can click, rather than requiring you to copy and paste them. The links will automatically open in a new tab.
+* If there are any URLs in the Performance Details section, make them actual links that you can click, rather than
+requiring you to copy and paste them. The links will automatically open in a new tab.
 
 > ![Reference Link](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/reference-link.png)
 > ![Link in Script](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/link-in-script.png)
 
-* Change the alert box that shows up for flagged jobs to be red instead of blue, so that it seems more like the actual warning that it is.
+* Change the alert box that shows up for flagged jobs to be red instead of blue, so that it seems more like the actual
+warning that it is.
 
 > ![Flagged Job](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/flagged-job.png)
 
-* Move the Client Details to a single, compact line at the top of the page under the job title/ID. This is nicer than having to scroll all the way to the bottom just to see how many reviews the client has, where they're from, etc.
+* Move the Client Details to a single, compact line at the top of the page under the job title/ID. This is nicer than
+having to scroll all the way to the bottom just to see how many reviews the client has, where they're from, etc.
 
 > ![Client Details](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/client-details.png)
 
 ## 2024-09-02
 
-* On the Statistics page, allow filtering the Audition History by the Listened/Shortlisted columns by clicking on the column headers.
+* On the Statistics page, allow filtering the Audition History by the Listened/Shortlisted columns by clicking on the
+column headers.
 
 > ![Filter auditions by listened](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/filter-auditions-by-listened.png)
 
@@ -156,13 +205,22 @@ _(on Response page)_
 
 ## 2024-09-01
 
-* Automatically show listen/shortlist % on Statistics page so that you don't have to calculate them yourself each time you look at the page.
+* Automatically show listen/shortlist % on Statistics page so that you don't have to calculate them yourself each time
+you look at the page.
 
 > ![Listen and Shortlist Percentages](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/stat-percentages-old.png)
 
 ## 2024-08-30
 
-* Allow editing Sample Scripts by clicking on them. On Mac, hold Command and click on the script. On Windows, hold the Windows key and click on the script. On mobile, long press on the script.
-* When responding to a job, automatically fill in the bid with the max budget. You can change it if you want to, but why not automatically fill in with the amount you usually want to use anyway?
-* Hide dollar amounts on the Statistics page by default. Click on the dollar amount to show it. This could be helpful when sharing your screen.
-* On the Answered Jobs page and in the Audition History of the Statistics page, link to the job posting rather than your response. Personally, I usually want to view the job posting rather than my response anyway, so I figured I might as well link to that by default.
+* Allow editing Sample Scripts by clicking on them. On Mac, hold Command and click on the script. On Windows, hold the
+Windows key and click on the script. On mobile, long press on the script.
+
+* When responding to a job, automatically fill in the bid with the max budget. You can change it if you want to, but why
+not automatically fill in with the amount you usually want to use anyway?
+
+* Hide dollar amounts on the Statistics page by default. Click on the dollar amount to show it. This could be helpful
+when sharing your screen.
+
+* On the Answered Jobs page and in the Audition History of the Statistics page, link to the job posting rather than your
+response. Personally, I usually want to view the job posting rather than my response anyway, so I figured I might as
+well link to that by default.
