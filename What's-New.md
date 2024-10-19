@@ -6,6 +6,15 @@ Jonathan Kelly
 
 ***
 
+## 2024-10-19
+
+* For audiobooks, display the PFH rates under the Budget on the Job Details page and under the Job Budget, Your
+Earnings, and Your Quote fields on the Job Response page.
+
+> ![Audiobook PFH in Job Highlights](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/audiobook-pfh-budget.png)
+
+> ![Audiobook PFH in Quote](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/audiobook-pfh-quote.png)
+
 ## 2024-10-10
 
 The Voices.com Helper is now a full browser extension! Well, almost. It has been approved for public consumption in the
