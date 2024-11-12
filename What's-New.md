@@ -135,7 +135,7 @@ displays as "5 weeks".)
 > ![More readable Licensing Terms](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/more-readable-licensing-terms.png)
 
 * For certain types of ads (currently Online, Radio, and TV), display a GVAA icon
-![GVAA logo](https://raw.githubusercontent.com/jonathankellyva/vdc-helper/refs/heads/main/img/gvaa-icon.png) next to the
+![GVAA logo](https://raw.githubusercontent.com/jonathankellyva/vdc-helper/refs/heads/main/src/img/gvaa-icon.png) next to the
 ad licensing details. Clicking the icon will open the
 [GVAA Rate Guide](https://globalvoiceacademy.com/gvaa-rate-guide-2/) a new tab and navigate directly to the
 corresponding section for the ad type.
