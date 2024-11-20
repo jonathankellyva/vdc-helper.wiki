@@ -6,6 +6,11 @@ Jonathan Kelly
 
 ***
 
+## 2024-11-20
+
+The Voices.com Helper browser extension is now also available on the
+[Microsoft Edge Add-Ons site](https://microsoftedge.microsoft.com/addons/detail/voicescom-helper/bekfnbcgjdeapfmnececgjkbhfdenaco).
+
 ## 2024-11-12
 
 The Voices.com Helper browser extension (first mentioned in the 2024-10-10 update below) is now publicly released on the
