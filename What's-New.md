@@ -6,6 +6,23 @@ Jonathan Kelly
 
 ***
 
+## Version 0.0.1.1 (2024-11-21)
+
+Fixed an issue where immediately after logging in you would sometimes see a wall of text starting with:
+
+```
+{"status":"success","data":{...
+```
+
+This was occurring because the feature that alerts you of new job invitations/listens/shortlists was trying to check for
+new data in the background even when not logged in yet. When you log in, Voices.com automatically sends you to the last
+page that you had visited. However, if this background check had occurred shortly before you finished logging in,
+Voices.com would send you to the special page that loads that data rather than the page that you were actually viewing.
+
+I have fixed the issue by preventing the background script from trying to check for new data unless you are logged in.
+
+Sorry about this issue!
+
 ## 2024-11-20
 
 The Voices.com Helper browser extension is now also available on the
