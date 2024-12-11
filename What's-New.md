@@ -6,6 +6,25 @@ Jonathan Kelly
 
 ***
 
+## Version 0.0.2.0 (2024-12-11)
+
+* Highlight low budgets (<$100) in red. In the future, this threshold will likely be made configurable.
+
+On the Job Details page:
+
+> ![Highlight Low Budget in Job Details](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/highlight-low-budget-in-job-details.png)
+
+On Jobs List pages:
+
+> ![Highlight Low Budget in Jobs List](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/highlight-low-budget-in-jobs-list.png)
+
+* Also, made several minor bug fixes:
+  * Handle case where job budget includes cents.
+  * Fix parsing of YouTube links in job descriptions in order to catch more cases and to start the video at the proper
+    time code when included in the link.
+  * Clear alerts icon if you already cleared it in a different window/tab.
+  * Fix Client Details sometimes still remaining visible at bottom of page.
+
 ## Version 0.0.1.1 (2024-11-21)
 
 Fixed an issue where immediately after logging in you would sometimes see a wall of text starting with:
