@@ -6,6 +6,10 @@ Jonathan Kelly
 
 ***
 
+Note: The dates below correspond to the date that I released the new version on my end, but it still might take several
+days for new versions to show up in each browser's repository, and it also might take some time before your browser
+auto-updates to the new version.
+
 ## Version 0.0.2.0 (2024-12-11)
 
 * Highlight low budgets (<$100) in red. In the future, this threshold will likely be made configurable.
