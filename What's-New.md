@@ -10,6 +10,29 @@ Note: The dates below correspond to the date that I released the new version on 
 days for new versions to show up in each browser's repository, and it also might take some time before your browser
 auto-updates to the new version.
 
+## Version 0.1.0.0 (2025-01-03)
+
+* For job invitations with VoiceMatch <100%, the VoiceMatch % and any non-matching tags (category, language, voice age,
+  accent, role, style) will be highlighted in red. Clicking on them will pop up a dialog box that displays all of your
+  demos sorted by how well they match the current job.
+
+> ![Poor VoiceMatch](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/poor-voicematch.png)
+
+> ![VoiceMatch Analysis](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/voicematch-analysis.png)
+
+* On the Job Details page, add a View link next to the Download link for DOCX reference files and sample scripts. These
+  will pop up the document in a new tab in your browser so that you don't have to download them and open them in a
+  separate application.
+
+> ![View Link for DOCX files](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/view-link-for-docx-files.png)
+
+* Fixed the Firefox version of the extension, which I discovered was egregiously broken (especially the alerts feature)
+  ever since I converted from a Tampermonkey script to a full browser extension. Alerts now work on Firefox for Desktop
+  and Firefox for Android.
+
+* Also included several changes to guard against errors in individual features from affecting other features on the page,
+  like what happened in version 0.0.2.0.
+
 ## Version 0.0.2.1 (2024-12-11)
 
 * Fixed bug in Audiobook PFH calculation introduced by previous version.
