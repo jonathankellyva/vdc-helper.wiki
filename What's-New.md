@@ -10,6 +10,23 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.1.0 (2025-01-13)
+
+* Add an Edit link next to the Sample Script header to make it more obvious that this is a feature.
+
+> ![Sample Script Edit Link](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/sample-script-edit-link.png)
+
+* Clicking on a notification will now open the corresponding job in a new tab in the browser. Previously, clicking on
+  notifications had no effect.
+
+* Add a [GVAA Rate Guide](https://globalvoiceacademy.com/gvaa-rate-guide-2/) link next to the Category in the Job
+  Highlights. Previously, the GVAA Rate Guide would only be linked from the ad licensing details tags, even though
+  there are many categories of jobs that you'd want to look up in the GVAA Rate Guide but that usually just use a
+  Non-Broadcast License.
+  * Someday I'll make the GVAA Rate Guide links actually link you to the proper section of the Rate Guide again, but
+    this has not worked (and has actually been made quite difficult) ever since the last GVAA site redesign, due to the
+    very dynamic way that the Rate Guide sections now get loaded in the page.
+
 ## Version 0.1.0.0 (2025-01-03)
 
 * For job invitations with VoiceMatch <100%, the VoiceMatch % and any non-matching tags (category, language, voice age,
