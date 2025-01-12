@@ -1,3 +1,7 @@
+For installation instructions, see [here](https://github.com/jonathankellyva/vdc-helper/blob/main/README.md).
+
+***
+
 This browser extension is completely free and open source, but if you would like to
 [send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
 
