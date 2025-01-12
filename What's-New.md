@@ -85,9 +85,6 @@ The Voices.com Helper browser extension (first mentioned in the 2024-10-10 updat
 [Firefox Browser Add-ons site](https://addons.mozilla.org/en-US/firefox/addon/vdc-helper/)! I have also submitted the
 extension to the Microsoft Edge Add-ons site, and I will post another update when it has been approved.
 
-[Here](https://github.com/jonathankellyva/vdc-helper/wiki/Browser-Extension-Migration) are instructions for removing the
-Tampermonkey script and installing the browser extension.
-
 ## 2024-10-19
 
 * For audiobooks, display the PFH rates under the Budget on the Job Details page and under the Job Budget, Your
