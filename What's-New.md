@@ -6,10 +6,6 @@ Jonathan Kelly
 
 ***
 
-Note: The dates below correspond to the date that I released the new version on my end, but it still might take several
-days for new versions to show up in each browser's repository, and it also might take some time before your browser
-auto-updates to the new version.
-
 ## Version 0.1.0.0 (2025-01-03)
 
 * For job invitations with VoiceMatch <100%, the VoiceMatch % and any non-matching tags (category, language, voice age,
