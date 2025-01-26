@@ -10,6 +10,17 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.1.1 (2025-01-26)
+
+* On the Job Details page, add a View link next to PDF files in the Reference Files section that works like the one
+  added for DOCX files. (The files are opened in Google Docs Viewer.) For some reason, the Voices.com site only adds
+  a View link for PDF files in the Sample Script section, not the Reference Files section, so this change makes it
+  possible to view PDF reference files easily without having to download them.
+
+* On the Statistics page, show listen/shortlist ratios in addition to percentages.
+
+> ![Statistics Ratios](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/stats-with-ratios.png)
+
 ## Version 0.1.1.0 (2025-01-13)
 
 * Add an Edit link next to the Sample Script header to make it more obvious that this is a feature.
