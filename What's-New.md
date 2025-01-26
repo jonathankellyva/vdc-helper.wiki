@@ -10,6 +10,20 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.2.0 (2025-02-27)
+
+* Fix feature that fills in your default response template. This feature was broken by a recent change to the VDC website.
+
+* Add a Copy link along with the recently added Edit link next to the Sample Script. The Copy link will copy the
+  Sample Script to the clipboard.
+
+> ![Sample Script Copy Link](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/sample-script-copy-link.png)
+
+* Also add a Pop Out link to pop out the Sample Script to its own small window. This lets you easily display just the
+  script by itself somewhere else, such as on a second monitor or prompter, or next to your DAW.
+
+> ![Sample Script Pop Out](https://raw.githubusercontent.com/wiki/jonathankellyva/vdc-helper/img/sample-script-pop-out.png)
+
 ## Version 0.1.1.2 (2025-02-01)
 
 * Sadly, this new version does not come with any new features but instead disables a feature that stopped working
