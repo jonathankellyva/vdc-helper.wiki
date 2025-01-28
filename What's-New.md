@@ -10,6 +10,30 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.3.0 (2025-03-16)
+
+* The notifications feature lives again!
+
+* The Alerts dropdown menu content is now scrollable. (Previously, there was no way to see older notifications after
+  they go past the bottom edge of the screen.)
+
+* Fixed the Sample Script Pop Out feature on Firefox, which had never worked properly. Nobody has any idea how
+  insanely difficult it was to get this seemingly simple feature working on both Chrome and Firefox. ;-)
+  In addition to fixing the feature on Firefox, I also made some improvements to how it works (on all browsers):
+  * If you edit the script in the main window, the script will also be updated automatically in the pop out window.
+  * The pop out windows will automatically resize themselves to accommodate longer scripts.
+
+* On a Job Detail page, the job status, # of responses, etc., are now periodically refreshed automatically.
+
+* Vimeo videos are now embedded in the page, just like is already done for YouTube videos.
+
+* Made several improvements to the Job Response page, mainly adding in many of the same features that have been
+  available on the Job Details page:
+  * Improved ad licensing tags. (i.e., highlight in-perp ads in red, other ads in green, made ad durations more concise
+    and readable, added a GVAA Rate Guide link, etc.)
+  * Added a GVAA Rate Guide link next to the Category.
+  * Hide empty performance details sections (those that just say, "N/A").
+
 ## Version 0.1.2.0 (2025-02-27)
 
 * Fix feature that fills in your default response template. This feature was broken by a recent change to the VDC website.
