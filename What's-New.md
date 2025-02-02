@@ -10,6 +10,14 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.1.2 (2025-02-01)
+
+* Sadly, this new version does not come with any new features but instead disables a feature that stopped working
+  recently. Voices.com seems to have made a change on their end that prevents the job notifications from working, so I
+  have disabled this feature. Hopefully I will be able to find a way to bring it back, but I'm not sure it will be
+  possible. So, at least for the time being, the Alerts menu is no longer shown at the top, and the extension no longer
+  checks for new job invitations/listens/shortlists. :(
+
 ## Version 0.1.1.1 (2025-01-26)
 
 * On the Job Details page, add a View link next to PDF files in the Reference Files section that works like the one
