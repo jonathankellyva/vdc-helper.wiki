@@ -10,6 +10,11 @@ Jonathan Kelly
 
 ***
 
+## Version 0.1.3.1 (2025-03-24)
+
+* I can't believe I'm saying this barely a week later, but Voices.com has broken the notifications feature yet again,
+  so I have disabled it again (hopefully only temporarily again).
+
 ## Version 0.1.3.0 (2025-03-16)
 
 * The notifications feature lives again!
