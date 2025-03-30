@@ -1,15 +1,3 @@
-For installation instructions, see [here](https://github.com/jonathankellyva/vdc-helper/blob/main/README.md).
-
-***
-
-This browser extension is completely free and open source, but if you would like to
-[send me a tip](https://tiptopjar.com/jskva), I would really appreciate it!
-
-Thank you,  
-Jonathan Kelly
-
-***
-
 ## Version 0.1.3.1 (2025-03-24)
 
 * I can't believe I'm saying this barely a week later, but Voices.com has broken the notifications feature yet again,
