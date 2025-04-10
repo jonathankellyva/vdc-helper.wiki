@@ -1,3 +1,8 @@
+## Version 0.1.3.2 (2025-04-09)
+
+* Voices.com made a change that broke the feature that fills in your default response template on the Job Response
+  page, but it required only a very simple fix. Still working on maybe fixing the notifications feature though...
+
 ## Version 0.1.3.1 (2025-03-24)
 
 * I can't believe I'm saying this barely a week later, but Voices.com has broken the notifications feature yet again,
