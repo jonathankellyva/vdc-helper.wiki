@@ -1,3 +1,9 @@
+## Version 0.1.3.3 (2026-02-07)
+
+* Temporarily disabled periodic updates of job status, # of responses, etc., since it was conflicting with some
+  recent change on the Voices website and would cause the "Reply to Job" button to stop functioning. This feature
+  will return in an upcoming version.
+
 ## Version 0.1.3.2 (2025-04-09)
 
 * Voices.com made a change that broke the feature that fills in your default response template on the Job Response
