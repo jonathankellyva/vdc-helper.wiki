@@ -1,3 +1,9 @@
+## Version 1.0.0.0 (2026-02-08)
+
+* Version 1.0.0.0 brings a lot of new things, including bringing back the notifications feature and adding a
+  configuration page. The "What's New" page will from now on be included directly in the extension, though,
+  so please check that out for more details about all of the new features.
+
 ## Version 0.1.3.3 (2026-02-07)
 
 * Temporarily disabled periodic updates of job status, # of responses, etc., since it was conflicting with some
